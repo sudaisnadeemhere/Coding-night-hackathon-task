@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Feed — Mini Social App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-feed">
+  <header class="topbar card">
+    <div class="top-left">
+      <h2>Mini Social</h2>
+      <p id="welcome" class="muted"></p>
+    </div>
+
+    <div class="top-right">
+      <input id="searchBar" type="search" placeholder="Search posts..." />
+      <select id="sortSelect" title="Sort posts">
+        <option value="latest">Latest First</option>
+        <option value="oldest">Oldest First</option>
+        <option value="mostLiked">Most Liked</option>
+      </select>
+
+      <button id="themeToggle" class="btn small">Dark</button>
+      <button id="logoutBtn" class="btn small ghost">Logout</button>
+    </div>
+  </header>
+
+  <main class="main-grid">
+    <section class="composer card">
+      <h3>Create Post</h3>
+      <textarea id="postText" rows="3" placeholder="What's happening?"></textarea>
+      <input id="postImageUrl" type="url" placeholder="Image URL (optional)" />
+      <div class="composer-row">
+        <button id="postBtn" class="btn">Post</button>
+        <button id="clearBtn" class="btn ghost">Clear</button>
+      </div>
+    </section>
+
+    <section class="feed card" id="feedContainer">
+      <!-- posts injected here -->
+      <p id="noPosts" class="muted">No posts yet — be the first!</p>
+    </section>
+  </main>
+
+  <!-- Simple edit modal -->
+  <div id="editModal" class="modal">
+  <div class="modal-content">
+    <h3>Edit Post</h3>
+    <textarea id="editText"></textarea>
+    <input type="text" id="editImageUrl" placeholder="Image URL">
+    <div class="modal-buttons">
+      <button id="saveEditBtn" class="btn-pink">Save</button>
+      <button id="cancelEditBtn" class="btn-grey">Cancel</button>
+    </div>
+  </div>
+</div>
+
+
+
+  <script src="app.js" defer></script>
+</body>
+</html>
